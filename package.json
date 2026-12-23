@@ -43,7 +43,7 @@
     "@vitest/ui": "^3.1.4",
     "happy-dom": "^20.11.1",
     "lefthook": "^1.7.16",
-    "semantic-release": "^25.0.8",
+    "semantic-release": "^26.0.3",
     "typescript": "^5.1.6",
     "vitest": "^3.1.4",
     "vitest-tiny-reporter": "^1.2.0"
