@@ -1,5 +1,8 @@
 # jscodeshift-rxjs-first-value-from
 
+> [!IMPORTANT]
+> This package has moved to [manbearwiz/codemods](https://github.com/manbearwiz/codemods/tree/main/packages/jscodeshift-rxjs-first-value-from). The npm package name and usage are unchanged. Please open issues and pull requests there.
+
 [![npm](https://img.shields.io/npm/v/jscodeshift-rxjs-first-value-from?style=flat-square)](https://www.npmjs.com/package/jscodeshift-rxjs-first-value-from?activeTab=versions)
 [![NPM](https://img.shields.io/npm/l/jscodeshift-rxjs-first-value-from?style=flat-square)](https://raw.githubusercontent.com/manbearwiz/jscodeshift-rxjs-first-value-from/master/LICENSE)
 [![npm](https://img.shields.io/npm/dt/jscodeshift-rxjs-first-value-from?style=flat-square)](https://www.npmjs.com/package/jscodeshift-rxjs-first-value-from)
